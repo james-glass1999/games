@@ -30,8 +30,22 @@ A retro arcade game set in Barcelona at night. You're a courier with one last pa
 
 **Watch out for:** the drones, and the odd ladrón who sprints at you. One zap and he drops his loot.
 
+## Planet Crumble
+
+A brick-breaker with a planet in the way. Send the ball through a narrow gap and past the barrier, then watch it multiply as it crumbles the planet block by block. Each new planet has a narrower gap and a wider barrier, and from level 3 the barrier moves.
+
+<img src="planet-crumble/cover.png" alt="Planet Crumble" width="300">
+
+| | Phone | Laptop |
+|---|---|---|
+| Move the paddle | Drag | Mouse, arrow keys or A / D |
+| Launch the ball | Lift your finger | Click or Space |
+| Pause | Button at the top | P |
+
+**Catch the tokens:** x3 triples your balls, W widens the paddle, S slows the balls and F adds a safety floor.
+
 ## How it's built
 
-Each game is one HTML file in its own folder, with no build step and no dependencies apart from a web font. The art is drawn in code and the music is generated in the browser. Open a game's `index.html` to play it.
+Each game is one HTML file in its own folder, with no build step and no dependencies apart from a web font. The art is drawn in code and the sound is generated in the browser. Open a game's `index.html` to play it.
 
 To add a game, give it a folder with its own `index.html`, then copy a block in the main `index.html`.
