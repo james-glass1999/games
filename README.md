@@ -18,7 +18,17 @@ A retro arcade game set in Barcelona at night. You're a courier with one last pa
 
 **Pick up:** lost parcels for points, crates for more oranges, a cortado for a triple zapper, shields that each soak up one hit (you can carry two), and tracas, strings of firecrackers that wipe out everything on screen (you can carry three).
 
-**Watch out for:** the drones, and the odd ladrón who sprints at you. Zap him first and he drops his loot.
+**Zapper upgrades:** it gets stronger as you go.
+
+| Neighbourhood | Zapper | What it does |
+|---|---|---|
+| Eixample | Zapper | One beam |
+| La Rambla | Twin zapper | Two beams side by side |
+| Barri Gòtic | Arc zapper | Lightning jumps to a second enemy |
+| Port Vell | Storm zapper | Three beams in a fan, plus lightning |
+| The last plaza | Thunder zapper | Faster, and lightning jumps twice |
+
+**Watch out for:** the drones, and the odd ladrón who sprints at you. One zap and he drops his loot.
 
 ## How it's built
 
