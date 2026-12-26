@@ -15,6 +15,10 @@ A retro arcade game set in Barcelona at night. You're a courier with one last pa
 | Throw an orange | Orange button | X |
 | Pause / sound | Buttons at the top | P / M |
 
+**Pick up:** lost parcels for points, crates for more oranges, a cortado for a triple zapper, and shields that each soak up one hit (you can carry two).
+
+**Watch out for:** the drones, and the odd ladrón who sprints at you. Zap him first and he drops his loot.
+
 ## How it's built
 
 Each game is one HTML file in its own folder, with no build step and no dependencies apart from a web font. The art is drawn in code and the music is generated in the browser. Open a game's `index.html` to play it.
