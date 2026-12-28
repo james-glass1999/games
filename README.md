@@ -44,6 +44,20 @@ A brick-breaker with a planet in the way. Send the ball through a narrow gap and
 
 **Catch the tokens:** x3 triples your balls, W widens the paddle, S slows the balls and F adds a safety floor.
 
+## ¡Gaviotas!
+
+You run a beach bar in Barcelona, and the birds want your tapas. Hold them off with a soda siphon. If one grabs a plate, hit it before it gets away, then catch the plate as it falls. Every fourth wave brings Don Gaviota, the boss.
+
+<img src="gaviotas/cover.png" alt="¡Gaviotas!" width="300">
+
+| | Phone | Laptop |
+|---|---|---|
+| Move | Drag anywhere | Arrow keys or A / D |
+| Spray | Fires by itself | Hold Space |
+| Pause / sound | Buttons at the top | P / M |
+
+**Catch the power-ups:** lemon sprays three ways, a cortado sprays faster, ice slows the birds, a parasol blocks one hit and a fresh tapa brings a plate back.
+
 ## How it's built
 
 Each game is one HTML file in its own folder, with no build step and no dependencies apart from a web font. The art is drawn in code and the sound is generated in the browser. Open a game's `index.html` to play it.
