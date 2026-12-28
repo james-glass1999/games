@@ -58,6 +58,22 @@ You run a beach bar in Barcelona, and the birds want your tapas. Hold them off w
 
 **Catch the power-ups:** lemon sprays three ways, a cortado sprays faster, ice slows the birds, a parasol blocks one hit and a fresh tapa brings a plate back.
 
+## ¡Vecinos!
+
+Two neighbours on facing Barcelona rooftops knock a ball across the lane with their brooms. Every miss costs a flowerpot, and losing all six ends the match. Beat five neighbours in turn, or play a friend on the same phone or laptop.
+
+<img src="vecinos/cover.png" alt="¡Vecinos!" width="300">
+
+| | Phone | Laptop |
+|---|---|---|
+| Move | Drag anywhere | Mouse, arrow keys or A / D |
+| Two players | One thumb on each half of the screen | A / D for the top roof, arrows for the bottom |
+| Pause / sound | Buttons at the top | P / M |
+
+**Curve and smash:** move as you hit to bend the ball. After five hits your broom glows, and a fast swipe sends a smash.
+
+**Hit the washing:** a shirt makes your broom longer, a towel slows your neighbour, socks add a second ball and a sheet grows a pot back.
+
 ## How it's built
 
 Each game is one HTML file in its own folder, with no build step and no dependencies apart from a web font. The art is drawn in code and the sound is generated in the browser. Open a game's `index.html` to play it.
